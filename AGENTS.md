@@ -10,7 +10,6 @@ Clone do [TabNews](https://tabnews.com.br) desenvolvido para o [curso.dev](https
 
 - Next.js com **App Router** (versão fixa no `package.json`)
 - React
-- JavaScript puro (sem TypeScript)
 
 ## Comandos
 
