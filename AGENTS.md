@@ -14,13 +14,17 @@ Clone do [TabNews](https://tabnews.com.br) desenvolvido para o [curso.dev](https
 ## Comandos
 
 ```bash
-npm install      # instala as dependências
-npm run dev      # servidor de desenvolvimento em http://localhost:3000
-npm run build    # build de produção
-npm run start    # serve o build de produção
+npm install           # instala as dependências
+npm run dev           # servidor de desenvolvimento em http://localhost:3000
+npm run build         # build de produção
+npm run start         # serve o build de produção
+npm run lint          # verifica o código com o ESLint
+npm run format        # formata os arquivos com o Prettier
+npm run format:check  # verifica a formatação sem alterar os arquivos
 ```
 
 ## Convenções
 
 - Rotas seguem o App Router: `app/<rota>/page.js`, com o layout raiz em `app/layout.js`.
 - O texto do projeto (commits, README) é em português.
+- Antes de concluir uma alteração, rode `npm run lint` e `npm run format:check` e garanta que passam sem erros.

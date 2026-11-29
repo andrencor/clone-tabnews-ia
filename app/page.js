@@ -31,10 +31,10 @@ export default async function Home() {
       </p>
       {total > 0 ? (
         <p className="stat">
-          <strong className="stat-value">{total.toLocaleString("pt-BR")}</strong>
-          <span className="stat-label">
-            conteúdos publicados no TabNews
-          </span>
+          <strong className="stat-value">
+            {total.toLocaleString("pt-BR")}
+          </strong>
+          <span className="stat-label">conteúdos publicados no TabNews</span>
         </p>
       ) : null}
       <a className="button" href="https://www.tabnews.com.br">
