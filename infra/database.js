@@ -1,6 +1,13 @@
 import { Client } from "pg";
 
 function getConfig() {
+  if (process.env.DATABASE_URL) {
+    return {
+      connectionString: process.env.DATABASE_URL,
+      ssl: { rejectUnauthorized: true },
+    };
+  }
+
   return {
     host: process.env.POSTGRES_HOST,
     port: Number(process.env.POSTGRES_PORT),
